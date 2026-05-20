@@ -78,7 +78,7 @@ The company wanted a detailed market study to:
 
 ### Explore live Dashboard here : [Dashboard link](https://app.powerbi.com/view?r=eyJrIjoiNWQxZDYzNmUtMWZmYS00ZDJkLTk0MmYtZTcwYzkzZjQwZTdjIiwidCI6ImM2ZTU0OWIzLTVmNDUtNDAzMi1hYWU5LWQ0MjQ0ZGM1YjJjNCJ9)
 
-#### 1. Overview
+#### 1. Overview : 
 
 <img width="1544" height="852" alt="Overview" src="https://github.com/user-attachments/assets/fa918b38-e2fb-4ee2-b32a-11da08f831f8" />
 
